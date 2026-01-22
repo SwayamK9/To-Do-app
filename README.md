@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # my_app
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# To-Do-app
+Beginner friendly To-Do app made with flutter 
+>>>>>>> db2dfd2e968080648570dacb91c5ea00367eff7c
