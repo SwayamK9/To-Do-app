@@ -1,21 +1,29 @@
-<<<<<<< HEAD
-# my_app
+# ✅ To-Do App (Flutter)
 
-A new Flutter project.
+A beginner-friendly **To-Do application built using Flutter**.  
+Create tasks, mark them as completed, and manage your daily workflow with a clean UI.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- ➕ Add new tasks
+- ✅ Mark tasks as completed / uncompleted
+- 🗑️ Delete tasks
+- 📱 Clean, beginner-friendly UI
+- ⚡ Fast and smooth performance
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# To-Do-app
-Beginner friendly To-Do app made with flutter 
->>>>>>> db2dfd2e968080648570dacb91c5ea00367eff7c
+## 🛠️ Tech Stack
+
+- **Flutter**
+- **Dart**
+
+---
+
+## 🚀 Getting Started
+
+### 1) Clone the repository
+```bash
+git clone https://github.com/SwayamK9/To-Do-app.git
